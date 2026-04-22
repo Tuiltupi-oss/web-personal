@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pablo Ruiz — Marketing & Contenido</title>
+  <meta name="description" content="Estudiante de 4º de Marketing en Málaga. Intern en ReveliumLab. Marca personal como caso de estudio aplicado.">
+  <meta name="author" content="Pablo Ruiz">
+
+  <!-- Open Graph (LinkedIn preview) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pablo Ruiz — Director de Operaciones de mi propia vida">
+  <meta property="og:description" content="Marketing, marca personal y contenido desde Málaga. Intern en ReveliumLab. Escalando presencia en LinkedIn.">
+  <meta property="og:image" content="https://tuiltupi-oss.github.io/PABLO-/assets/about-me.jpg">
+  <meta property="og:url" content="https://tuiltupi-oss.github.io/PABLO-/">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pablo Ruiz — Director de Operaciones de mi propia vida">
+  <meta name="twitter:description" content="Marketing, marca personal y contenido desde Málaga.">
+  <meta name="twitter:image" content="https://tuiltupi-oss.github.io/PABLO-/assets/about-me.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23111'/><text x='50%' y='50%' dominant-baseline='central' text-anchor='middle' fill='white' font-family='system-ui,sans-serif' font-weight='800' font-size='13'>PR</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #FAFAF8;
+      --white: #FFFFFF;
+      --dark: #111110;
+      --dark2: #27272A;
+      --text: #3F3F46;
+      --muted: #71717A;
+      --border: #E4E4E7;
+      --border2: #D4D4D8;
+      --blue: #1D4ED8;
+      --blue-light: #2563EB;
+      --blue-pale: #EFF6FF;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ─── FOCUS STYLES (accessibility) ─── */
+    :focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 0 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(250,250,248,0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      color: var(--dark);
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+      align-items: center;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.2px;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--dark); }
+    .nav-cta {
+      background: var(--dark) !important;
+      color: var(--white) !important;
+      padding: 7px 18px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+      font-size: 13px !important;
+      transition: background 0.15s !important;
+    }
+    .nav-cta:hover { background: var(--dark2) !important; }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      align-items: center;
+      gap: 80px;
+      padding: 100px 60px 80px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-left {}
+    .hero-label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+      border: 1px solid var(--border2);
+      padding: 5px 12px;
+      border-radius: 4px;
+      margin-bottom: 32px;
+      background: var(--white);
+    }
+    .hero h1 {
+      font-size: clamp(36px, 4vw, 60px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -2px;
+      margin-bottom: 28px;
+      color: var(--dark);
+      max-width: 640px;
+    }
+    .hero-sub {
+      font-size: 17px;
+      color: var(--text);
+      line-height: 1.7;
+      max-width: 500px;
+      margin-bottom: 40px;
+    }
+    .hero-sub strong { color: var(--dark); font-weight: 600; }
+    .hero-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 8px;
+      transition: all 0.15s;
+    }
+    .btn-dark {
+      background: var(--dark);
+      color: var(--white);
+    }
+    .btn-dark:hover { background: var(--dark2); transform: translateY(-1px); }
+    .btn-outline {
+      background: var(--white);
+      color: var(--dark);
+      border: 1.5px solid var(--border2);
+    }
+    .btn-outline:hover { border-color: var(--dark); transform: translateY(-1px); }
+    .hero-right {}
+    .hero-photo {
+      position: relative;
+    }
+    .hero-photo img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      object-position: top;
+      border-radius: 12px;
+      display: block;
+      filter: grayscale(15%);
+    }
+    .hero-photo-label {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      background: var(--dark);
+      color: var(--white);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 4px;
+    }
+
+    /* ─── SECTION BASE ─── */
+    section {
+      border-bottom: 1px solid var(--border);
+    }
+    .section-wrap {
+      padding: 80px 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .section-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+    }
+    .section-title {
+      font-size: clamp(22px, 2.5vw, 32px);
+      font-weight: 800;
+      letter-spacing: -0.8px;
+      color: var(--dark);
+    }
+    .section-divider {
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* ─── QUARTERLY REVIEW ─── */
+    #quarterly { background: var(--white); }
+    .quarterly-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .quarterly-block {
+      background: var(--white);
+      padding: 32px;
+    }
+    .q-label {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      display: block;
+    }
+    .q-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 12px;
+      letter-spacing: -0.2px;
+    }
+    .q-body {
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .q-body strong { color: var(--dark); font-weight: 600; }
+    .q-tag {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--blue);
+      background: var(--blue-pale);
+      padding: 4px 10px;
+      border-radius: 4px;
+      letter-spacing: 0.3px;
+    }
+
+    /* ─── CASOS / PORTFOLIO ─── */
+    #casos {}
+    .casos-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .caso-card {
+      background: var(--white);
+      padding: 36px 40px;
+      display: grid;
+      grid-template-columns: 64px 1fr auto;
+      gap: 32px;
+      align-items: start;
+      transition: background 0.15s;
+    }
+    .caso-card:hover { background: var(--bg); }
+    .caso-num {
+      font-size: 40px;
+      font-weight: 900;
+      color: var(--border2);
+      letter-spacing: -2px;
+      line-height: 1;
+      padding-top: 4px;
+    }
+    .caso-body {}
+    .caso-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--dark);
+      letter-spacing: -0.4px;
+      margin-bottom: 10px;
+    }
+    .caso-desc {
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.75;
+      max-width: 560px;
+    }
+    .caso-role {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      border: 1px solid var(--border2);
+      padding: 6px 14px;
+      border-radius: 4px;
+      white-space: nowrap;
+      margin-top: 4px;
+    }
+
+    /* ─── STACK & REFERENCIAS ─── */
+    #stack { background: var(--white); }
+    .stack-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .stack-col {
+      background: var(--white);
+      padding: 32px;
+    }
+    .stack-label {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      display: block;
+    }
+    .stack-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .stack-item {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--dark2);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 6px;
+    }
+
+    /* ─── CONTENIDO ─── */
+    #contenido {}
+    .canales-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .canal-card {
+      background: var(--white);
+      padding: 32px;
+      text-decoration: none;
+      transition: background 0.15s;
+      display: block;
+    }
+    .canal-card:hover { background: var(--bg); }
+    .canal-platform {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .canal-platform-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .canal-handle {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--dark);
+      letter-spacing: -0.3px;
+      margin-bottom: 8px;
+    }
+    .canal-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .canal-arrow {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--dark);
+    }
+
+    /* ─── CONTACTO ─── */
+    #contacto { background: var(--dark); border-bottom: none; }
+    #contacto .section-wrap { padding: 80px 60px; }
+    #contacto .section-tag { color: #52525B; }
+    #contacto .section-title { color: var(--white); }
+    #contacto .section-divider { background: #27272A; }
+    .contacto-line {
+      font-size: 20px;
+      color: #A1A1AA;
+      line-height: 1.6;
+      max-width: 600px;
+      margin-bottom: 32px;
+    }
+    .contacto-line a {
+      color: var(--white);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .contacto-line a:hover { color: #D4D4D8; }
+    .contacto-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn-white {
+      background: var(--white);
+      color: var(--dark);
+    }
+    .btn-white:hover { background: #F4F4F5; transform: translateY(-1px); }
+    .btn-ghost {
+      background: transparent;
+      color: #A1A1AA;
+      border: 1.5px solid #3F3F46;
+    }
+    .btn-ghost:hover { border-color: #71717A; color: var(--white); transform: translateY(-1px); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--dark);
+      border-top: 1px solid #1C1C1E;
+      padding: 24px 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .footer-logo { font-size: 13px; font-weight: 600; color: #3F3F46; }
+    .footer-copy { font-size: 12px; color: #3F3F46; }
+    .footer-right {
+      display: flex;
+      gap: 20px;
+    }
+    .footer-link {
+      font-size: 12px;
+      color: #52525B;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .footer-link:hover { color: #A1A1AA; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1024px) {
+      nav { padding: 0 32px; }
+      .nav-links { display: none; }
+      .hero { grid-template-columns: 1fr; padding: 80px 32px 60px; gap: 48px; }
+      .hero-right { order: -1; max-width: 320px; }
+      .hero h1 { font-size: clamp(32px, 6vw, 52px); }
+      .section-wrap { padding: 60px 32px; }
+      .quarterly-grid { grid-template-columns: 1fr; }
+      .caso-card { grid-template-columns: 48px 1fr; }
+      .caso-role { grid-column: 2; }
+      .stack-grid { grid-template-columns: 1fr; }
+      .canales-grid { grid-template-columns: 1fr; }
+      footer { padding: 20px 32px; flex-direction: column; gap: 10px; text-align: center; }
+      .footer-right { justify-content: center; }
+    }
+
+    @media (max-width: 640px) {
+      nav { padding: 0 20px; }
+      .hero { padding: 72px 20px 48px; }
+      .section-wrap { padding: 48px 20px; }
+      .caso-card { padding: 24px 20px; gap: 16px; grid-template-columns: 40px 1fr; }
+      .quarterly-block, .stack-col { padding: 24px 20px; }
+      .canal-card { padding: 24px 20px; }
+      footer { padding: 20px; }
+      .section-header { flex-wrap: wrap; }
+      .section-divider { display: none; }
+    }
+
+    /* ─── FADE IN ─── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Navegación principal">
+  <a href="#" class="nav-logo" aria-label="Pablo Ruiz — inicio">Pablo Ruiz</a>
+  <ul class="nav-links">
+    <li><a href="#quarterly">Quarterly</a></li>
+    <li><a href="#casos">Casos</a></li>
+    <li><a href="#stack">Stack</a></li>
+    <li><a href="#contenido">Contenido</a></li>
+    <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<main>
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="hero-left fade-up">
+    <span class="hero-label">Marketing · Málaga · 2026</span>
+    <h1 id="hero-heading">Director de Operaciones<br>de mi propia vida.</h1>
+    <p class="hero-sub">
+      Marketing, marca personal y contenido desde Málaga.<br>
+      Actualmente: estudiante de 4º, intern en <strong>ReveliumLab</strong>, escalando presencia en <strong>LinkedIn</strong>.
+    </p>
+    <div class="hero-actions">
+      <a href="#casos" class="btn btn-dark">Ver portfolio</a>
+      <a href="https://www.linkedin.com/in/pablo-ruiz-maleno-783864353/" target="_blank" rel="noopener" class="btn btn-outline">
+        Conectar en LinkedIn
+        <svg width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="hero-right fade-up" style="transition-delay:.12s">
+    <div class="hero-photo">
+      <img src="assets/about-me.jpg" alt="Pablo Ruiz — Marketing e Investigación de Mercados, Málaga" onerror="this.style.display='none'">
+      <span class="hero-photo-label">Pablo Ruiz</span>
+    </div>
+  </div>
+</section>
+
+<!-- QUARTERLY REVIEW -->
+<section id="quarterly" aria-labelledby="quarterly-heading">
+  <div class="section-wrap">
+    <div class="section-header fade-up">
+      <span class="section-tag">Q1–Q2 2026</span>
+      <h2 class="section-title" id="quarterly-heading">Quarterly Review</h2>
+      <div class="section-divider" aria-hidden="true"></div>
+    </div>
+    <div class="quarterly-grid fade-up">
+      <div class="quarterly-block">
+        <span class="q-label">Rol actual</span>
+        <h3 class="q-title">Intern — ReveliumLab</h3>
+        <p class="q-body">
+          Ejecución de contenido en Instagram y TikTok para academia de preparación PAU.<br><br>
+          Responsable de identidad visual <strong>Warm Tech</strong>: negro, blanco, naranja, tipografía bold en mayúsculas. Carousels, Reels y calendario editorial semanal.
+        </p>
+        <span class="q-tag">Marketing & Diseño</span>
+      </div>
+      <div class="quarterly-block">
+        <span class="q-label">Formación</span>
+        <h3 class="q-title">4º — Marketing e Investigación de Mercados</h3>
+        <p class="q-body">
+          Universidad de Málaga.<br><br>
+          Investigación de mercados, comportamiento del consumidor, estrategia de marca y comunicación integrada. Aplicación directa en proyectos en curso.
+        </p>
+        <span class="q-tag">En ejecución</span>
+      </div>
+      <div class="quarterly-block">
+        <span class="q-label">Proyecto paralelo</span>
+        <h3 class="q-title">Marca personal como caso de estudio</h3>
+        <p class="q-body">
+          Pipeline de contenido activo en TikTok, Reels, Shorts y LinkedIn. Auditorías de retención por plataforma, iteración sobre métricas.<br><br>
+          Trato mi propia marca como un producto en fase de rebrand.
+        </p>
+        <span class="q-tag">Iteración continua</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASOS -->
+<section id="casos" aria-labelledby="casos-heading">
+  <div class="section-wrap">
+    <div class="section-header fade-up">
+      <span class="section-tag">Portfolio</span>
+      <h2 class="section-title" id="casos-heading">Casos</h2>
+      <div class="section-divider" aria-hidden="true"></div>
+    </div>
+    <div class="casos-grid fade-up">
+
+      <article class="caso-card">
+        <div class="caso-num" aria-hidden="true">01</div>
+        <div class="caso-body">
+          <h3 class="caso-title">ReveliumLab — Presencia digital desde cero</h3>
+          <p class="caso-desc">
+            Construcción del sistema de contenido de Instagram para academia de preparación PAU. Sistema visual Warm Tech implementado desde cero: identidad, calendario editorial, carousels iterados sobre métricas de alcance y copy, producción de Reels. Cadencia semanal estable y on-brand.
+          </p>
+        </div>
+        <span class="caso-role">Intern — Marketing & Diseño</span>
+      </article>
+
+      <article class="caso-card">
+        <div class="caso-num" aria-hidden="true">02</div>
+        <div class="caso-body">
+          <h3 class="caso-title">LinkedIn — Análisis de marca como formato editorial</h3>
+          <p class="caso-desc">
+            Publicación semanal en LinkedIn analizando marcas desde una lente estratégica. Cobertura de streetwear (Scuffers, Ganga Tattoo), eventos (Scrapworld) y lujo. Cadencia editorial construida desde cero como ejercicio de posicionamiento propio en el canal más relevante para reclutadores y stakeholders del sector.
+          </p>
+        </div>
+        <span class="caso-role">Content Strategy & Autor</span>
+      </article>
+
+      <article class="caso-card">
+        <div class="caso-num" aria-hidden="true">03</div>
+        <div class="caso-body">
+          <h3 class="caso-title">Marca personal — Rebrand completo como producto</h3>
+          <p class="caso-desc">
+            Posicionamiento, identidad visual y go-to-market de mi propia marca personal. Pipeline de contenido activo en TikTok, Reels, Shorts y LinkedIn. Auditorías de retención por plataforma, iteración sobre métricas de alcance y engagement. Referente creativo: Nil Ojeda. Stack de producción: iPhone 16 Pro, CapCut.
+          </p>
+        </div>
+        <span class="caso-role">Todo</span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- STACK & REFERENCIAS -->
+<section id="stack" aria-labelledby="stack-heading">
+  <div class="section-wrap">
+    <div class="section-header fade-up">
+      <span class="section-tag">Herramientas</span>
+      <h2 class="section-title" id="stack-heading">Stack & Referencias</h2>
+      <div class="section-divider" aria-hidden="true"></div>
+    </div>
+    <div class="stack-grid fade-up">
+      <div class="stack-col">
+        <span class="stack-label">Herramientas</span>
+        <div class="stack-items">
+          <span class="stack-item">CapCut</span>
+          <span class="stack-item">Canva</span>
+          <span class="stack-item">Notion</span>
+          <span class="stack-item">iPhone 16 Pro</span>
+          <span class="stack-item">Meta Business Suite</span>
+          <span class="stack-item">LinkedIn Analytics</span>
+        </div>
+      </div>
+      <div class="stack-col">
+        <span class="stack-label">Referencias creativas</span>
+        <div class="stack-items">
+          <span class="stack-item">Nil Ojeda</span>
+          <span class="stack-item">Alex Hormozi</span>
+          <span class="stack-item">David Perell</span>
+          <span class="stack-item">Iman Gadzhi</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENIDO -->
+<section id="contenido" aria-labelledby="contenido-heading">
+  <div class="section-wrap">
+    <div class="section-header fade-up">
+      <span class="section-tag">Canales</span>
+      <h2 class="section-title" id="contenido-heading">Contenido</h2>
+      <div class="section-divider" aria-hidden="true"></div>
+    </div>
+    <div class="canales-grid fade-up">
+
+      <a href="https://www.tiktok.com/@pabloruiiiiz" target="_blank" rel="noopener" class="canal-card" aria-label="TikTok de Pablo Ruiz">
+        <div class="canal-platform">
+          <span class="canal-platform-dot" style="background:#000"></span>
+          TikTok
+        </div>
+        <div class="canal-handle">@pabloruiiiiz</div>
+        <p class="canal-desc">Transformación física y hábitos documentados en formato vídeo corto. El proceso sin editar.</p>
+        <span class="canal-arrow">Ver canal →</span>
+      </a>
+
+      <a href="https://www.instagram.com/pabloruiiiiz/" target="_blank" rel="noopener" class="canal-card" aria-label="Instagram de Pablo Ruiz">
+        <div class="canal-platform">
+          <span class="canal-platform-dot" style="background:radial-gradient(circle at 30% 110%,#f09433,#dc2743,#bc1888)"></span>
+          Instagram
+        </div>
+        <div class="canal-handle">@pabloruiiiiz</div>
+        <p class="canal-desc">Reels y posts de fitness, mentalidad y lifestyle. Pipeline visual en iteración continua.</p>
+        <span class="canal-arrow">Ver perfil →</span>
+      </a>
+
+      <a href="https://www.linkedin.com/in/pablo-ruiz-maleno-783864353/" target="_blank" rel="noopener" class="canal-card" aria-label="LinkedIn de Pablo Ruiz">
+        <div class="canal-platform">
+          <span class="canal-platform-dot" style="background:#0A66C2"></span>
+          LinkedIn
+        </div>
+        <div class="canal-handle">Pablo Ruiz</div>
+        <p class="canal-desc">Análisis de marcas y estrategia de contenido. Canal principal para stakeholders del sector.</p>
+        <span class="canal-arrow">Conectar →</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" aria-labelledby="contacto-heading">
+  <div class="section-wrap">
+    <div class="section-header fade-up">
+      <span class="section-tag">Contacto</span>
+      <h2 class="section-title" id="contacto-heading">Hablemos</h2>
+      <div class="section-divider" aria-hidden="true"></div>
+    </div>
+    <p class="contacto-line fade-up">
+      Para colaboraciones, proyectos o simplemente hablar de marca: <a href="mailto:tuiltupi@gmail.com">tuiltupi@gmail.com</a>
+    </p>
+    <div class="contacto-links fade-up">
+      <a href="mailto:tuiltupi@gmail.com" class="btn btn-white">Enviar email</a>
+      <a href="https://www.linkedin.com/in/pablo-ruiz-maleno-783864353/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-logo">Pablo Ruiz</span>
+  <span class="footer-copy">© 2026</span>
+  <div class="footer-right">
+    <a href="https://www.instagram.com/pabloruiiiiz/" target="_blank" rel="noopener" class="footer-link">Instagram</a>
+    <a href="https://www.linkedin.com/in/pablo-ruiz-maleno-783864353/" target="_blank" rel="noopener" class="footer-link">LinkedIn</a>
+    <a href="https://www.tiktok.com/@pabloruiiiiz" target="_blank" rel="noopener" class="footer-link">TikTok</a>
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
